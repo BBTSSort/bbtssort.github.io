@@ -384,10 +384,7 @@ test("all-tie sort: progress climbs past the comparison-only ceiling before comp
       maxBeforeDone = Math.max(maxBeforeDone, sort.progress());
     }
   }
-  assert.ok(
-    maxBeforeDone >= 50,
-    `expected progress to climb past 50% before final click; saw max ${maxBeforeDone}%`,
-  );
+  assert.ok(maxBeforeDone >= 50, `expected progress to climb past 50% before final click; saw max ${maxBeforeDone}%`);
 });
 
 test("expectedComparisons matches recurrence T(n) = T(ceil(n/2)) + T(floor(n/2)) + (n - 1)", () => {
